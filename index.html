@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sampath</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+ <style>
+  .projectcontainer{
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;}
+   
+    
+    body {
+        margin: 0;
+        background: #ffffff; /* changed to white */
+        font-family: 'Segoe UI', sans-serif;
+    }
+
+    /* Navbar (clean white style instead of dark glass) */
+    .custom-navbar {
+        background: #191717;
+        border-bottom: 1px solid #e5e7eb;
+    }
+
+    /* Logo */
+    .logo {
+        font-size: 22px;
+        font-weight: bold;
+        color: #0d6efd; /* Bootstrap primary */
+    }
+
+    /* Nav links */
+    .nav-link {
+        color: #6c757d !important; /* Bootstrap secondary */
+        transition: 0.3s;
+        position: relative;
+    }
+
+    .nav-link:hover {
+        color: #0d6efd !important; /* Bootstrap primary */
+    }
+
+    /* Underline animation */
+    .nav-link::after {
+        content: "";
+        position: absolute;
+        width: 0%;
+        height: 2px;
+        background: #0d6efd;
+        left: 0;
+        bottom: 0;
+        transition: 0.3s;
+    }
+
+    .nav-link:hover::after {
+        width: 100%;
+    }
+
+    /* Buttons */
+    .btn-github {
+        border: 1px solid #0d6efd;
+        color: #0d6efd;
+    }
+
+    .btn-github:hover {
+        background: #0d6efd;
+        color: #fff;
+    }
+
+    .btn-linkedin {
+        background: #0a66c2;
+        color: white;
+    }
+
+    .btn-linkedin:hover {
+        background: #004182;
+    }
+
+    /* Search box */
+    .search-box {
+        background: #ffffff;
+        border: 1px solid #ced4da;
+        color: #212529;
+    }
+
+    .search-box::placeholder {
+        color: #6c757d;
+    }
+</style>
+</head>
+
+<body>
+
+<header class="p-3 custom-navbar">
+    <div class="container d-flex flex-wrap align-items-center justify-content-between">
+
+        <!-- Logo -->
+        <div class="logo">Sampath</div>
+
+        <!-- Nav Links -->
+        <ul class="nav">
+            <li><a href="#" class="nav-link px-3">Home</a></li>
+            <li><a href="#" class="nav-link px-3">Projects</a></li>
+            <li><a href="#" class="nav-link px-3">Skills</a></li>
+            <li><a href="#" class="nav-link px-3">Experience</a></li>
+            <li><a href="#" class="nav-link px-3">Contact</a></li>
+        </ul>
+
+        <!-- Right Section -->
+        <div class="d-flex align-items-center gap-2">
+
+            <!-- Search -->
+            <input type="search" class="form-control search-box" placeholder="Search...">
+
+            <!-- Buttons -->
+            <a href="https://github.com" class="btn btn-github">GitHub</a>
+            <a href="https://www.linkedin.com" class="btn btn-linkedin">LinkedIn</a>
+
+        </div>
+
+    </div>
+
+</header>
+ <div class="container py-5">
+  <div class="row flex-lg-row-reverse align-items-center g-5">
+
+    <!-- Image -->
+    <div class="col-10 col-sm-8 col-lg-6">
+      <img src="./Sampath.jpeg" 
+           class="d-block mx-lg-auto img-fluid rounded shadow" 
+           alt="Portfolio Image" 
+           width="350" 
+           height="350 " 
+           loading="lazy">
+    </div>
+
+    <!-- Content -->
+    <div class="col-lg-6">
+      <h1 class="display-5 fw-bold lh-1 mb-3">
+        Hi, I'm Sampath 👋
+      </h1>
+
+      <p class="lead">
+        I am a student at MNR University, passionate about web development and building modern, responsive websites using HTML, CSS, JavaScript, and Bootstrap.
+      </p>
+
+      <p>
+        I love creating clean UI designs, interactive web experiences, and continuously improving my skills in front-end development.
+      </p>
+
+      <!-- Buttons -->
+      <div class="d-grid gap-2 d-md-flex justify-content-md-start">
+        <a href="" class="btn btn-primary btn-lg px-4 me-md-2">
+          View Projects
+        </a>
+        <a href="#" class="btn btn-outline-secondary btn-lg px-4">
+          Contact Me
+        </a>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="text-center mb-5">
+    <h2 class="fw-bold">My Project</h2>
+    <p class="text-muted">Project's ,I worked with</p>
+  </div>
+
+<div class="projectcontainer"><div class="card shadow-sm h-100" style="width: 250px;">
+
+  <!-- Project Image -->
+  <img src="./Camera.png   " class="card-img-top" alt="Project Image">
+
+  <!-- Card Body -->
+  <div class="card-body d-flex flex-column">
+    
+    <h5 class="card-title">Project 1</h5>
+    
+    <h6 class="card-subtitle mb-2 text-muted">
+      HTML • CSS • Bootstrap
+    </h6>
+    
+    <p class="card-text">
+      A responsive personal portfolio website showcasing my projects, skills, and contact information with a modern UI design.
+    </p>
+
+    <!-- Buttons -->
+    <div class="mt-auto">
+      <a href="#" class="btn btn-primary btn-sm me-2">Live Demo</a>
+      <a href="#" class="btn btn-outline-secondary btn-sm">GitHub</a>
+    </div>
+
+  </div>
+</div>    
+<div class="card shadow-sm h-100" style="width: 250px;">
+
+  <!-- Project Image -->
+  <img src="./Camera.png" class="card-img-top" alt="Project Image">
+
+  <!-- Card Body -->
+  <div class="card-body d-flex flex-column">
+    
+    <h5 class="card-title">Project 2</h5>
+    
+    <h6 class="card-subtitle mb-2 text-muted">
+      HTML • CSS • Bootstrap
+    </h6>
+    
+    <p class="card-text">
+      A responsive personal portfolio website showcasing my projects, skills, and contact information with a modern UI design.
+    </p>
+
+    <!-- Buttons -->
+    <div class="mt-auto">
+      <a href="#" class="btn btn-primary btn-sm me-2">Live Demo</a>
+      <a href="#" class="btn btn-outline-secondary btn-sm">GitHub</a>
+    </div>
+
+  </div>
+</div>
+<div class="card shadow-sm h-100" style="width: 250px;">
+
+  <!-- Project Image -->
+  <img src="./Camera.png" class="card-img-top" alt="Project Image">
+
+  <!-- Card Body -->
+  <div class="card-body d-flex flex-column">
+    
+    <h5 class="card-title">Project 3</h5>
+    
+    <h6 class="card-subtitle mb-2 text-muted">
+      HTML • CSS • Bootstrap
+    </h6>
+    
+    <p class="card-text">
+      A responsive personal portfolio website showcasing my projects, skills, and contact information with a modern UI design.
+    </p>
+
+    <!-- Buttons -->
+    <div class="mt-auto">
+      <a href="#" class="btn btn-primary btn-sm me-2">Live Demo</a>
+      <a href="#" class="btn btn-outline-secondary btn-sm">GitHub</a>
+    </div>
+
+  </div>
+</div>
+<div class="card shadow-sm h-100" style="width: 250px;">
+
+  <!-- Project Image -->
+  <img src="./Camera.png" class="card-img-top" alt="Project Image">
+
+  <!-- Card Body -->
+  <div class="card-body d-flex flex-column">
+    
+    <h5 class="card-title">Project 4</h5>
+    
+    <h6 class="card-subtitle mb-2 text-muted">
+      HTML • CSS • Bootstrap
+    </h6>
+    
+    <p class="card-text">
+      A responsive personal portfolio website showcasing my projects, skills, and contact information with a modern UI design.
+    </p>
+
+    <!-- Buttons -->
+    <div class="mt-auto">
+      <a href="#" class="btn btn-primary btn-sm me-2">Live Demo</a>
+      <a href="#" class="btn btn-outline-secondary btn-sm">GitHub</a>
+    </div>
+
+  </div>
+</div>
+<div class="card shadow-sm h-100" style="width: 250px;">
+
+  <!-- Project Image -->
+  <img src="./Camera.png" class="card-img-top" alt="Project Image">
+
+  <!-- Card Body -->
+  <div class="card-body d-flex flex-column">
+    
+    <h5 class="card-title">Project 5</h5>
+    
+    <h6 class="card-subtitle mb-2 text-muted">
+      HTML • CSS • Bootstrap
+    </h6>
+    
+    <p class="card-text">
+      A responsive personal portfolio website showcasing my projects, skills, and contact information with a modern UI design.
+    </p>
+
+    <!-- Buttons -->
+    <div class="mt-auto">
+      <a href="#" class="btn btn-primary btn-sm me-2">Live Demo</a>
+      <a href="#" class="btn btn-outline-secondary btn-sm">GitHub</a>
+    </div>
+
+  </div>
+</div>
+<div class="card shadow-sm h-100" style="width: 250px;">
+
+  <!-- Project Image -->
+  <img src="./Camera.png" class="card-img-top" alt="Project Image">
+
+  <!-- Card Body -->
+  <div class="card-body d-flex flex-column">
+    
+    <h5 class="card-title">Project 6</h5>
+    
+    <h6 class="card-subtitle mb-2 text-muted">
+      HTML • CSS • Bootstrap
+    </h6>
+    
+    <p class="card-text">
+      A responsive personal portfolio website showcasing my projects, skills, and contact information with a modern UI design.
+    </p>
+
+    <!-- Buttons -->
+    <div class="mt-auto">
+      <a href="#" class="btn btn-primary btn-sm me-2">Live Demo</a>
+      <a href="#" class="btn btn-outline-secondary btn-sm">GitHub</a>
+    </div>
+
+  </div>
+</div>
+</div>
+<div class="container py-5">
+
+  <!-- Section Title -->
+  <div class="text-center mb-5">
+    <h2 class="fw-bold">My Skills</h2>
+    <p class="text-muted">A detailed overview of my technical expertise</p>
+  </div>
+
+  <div class="row g-4">
+
+    <!-- Frontend Skills -->
+    <div class="col-md-6 col-lg-4">
+      <div class="card shadow-sm h-100">
+        <div class="card-body">
+          <h4 class="card-title mb-3">Frontend Development</h4>
+
+          <p class="text-muted">
+            Building responsive and user-friendly interfaces using modern web technologies.
+          </p>
+
+          <!-- HTML -->
+          <div class="mb-3">
+            <div class="d-flex justify-content-between">
+              <span>HTML</span>
+              <span>90%</span>
+            </div>
+            <div class="progress">
+              <div class="progress-bar" style="width: 90%"></div>
+            </div>
+          </div>
+
+          <!-- CSS -->
+          <div class="mb-3">
+            <div class="d-flex justify-content-between">
+              <span>CSS</span>
+              <span>85%</span>
+            </div>
+            <div class="progress">
+              <div class="progress-bar bg-success" style="width: 85%"></div>
+            </div>
+          </div>
+
+          <!-- Bootstrap -->
+          <div class="mb-3">
+            <div class="d-flex justify-content-between">
+              <span>Bootstrap</span>
+              <span>80%</span>
+            </div>
+            <div class="progress">
+              <div class="progress-bar bg-info" style="width: 80%"></div>
+            </div>
+          </div>
+
+          <!-- JavaScript -->
+          <div>
+            <div class="d-flex justify-content-between">
+              <span>JavaScript</span>
+              <span>75%</span>
+            </div>
+            <div class="progress">
+              <div class="progress-bar bg-warning" style="width: 75%"></div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- Programming Skills -->
+    <div class="col-md-6 col-lg-4">
+      <div class="card shadow-sm h-100">
+        <div class="card-body">
+          <h4 class="card-title mb-3">Programming</h4>
+
+          <p class="text-muted">
+            Strong foundation in programming concepts and problem-solving skills.
+          </p>
+
+          <div class="mb-3">
+            <div class="d-flex justify-content-between">
+              <span>Python</span>
+              <span>70%</span>
+            </div>
+            <div class="progress">
+              <div class="progress-bar bg-dark" style="width: 70%"></div>
+            </div>
+          </div>
+
+          <div class="mb-3">
+            <div class="d-flex justify-content-between">
+              <span>C Language</span>
+              <span>65%</span>
+            </div>
+            <div class="progress">
+              <div class="progress-bar bg-secondary" style="width: 65%"></div>
+            </div>
+          </div>
+
+          <div>
+            <div class="d-flex justify-content-between">
+              <span>Java</span>
+              <span>60%</span>
+            </div>
+            <div class="progress">
+              <div class="progress-bar bg-danger" style="width: 60%"></div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- Tools & Technologies -->
+    <div class="col-md-6 col-lg-4">
+      <div class="card shadow-sm h-100">
+        <div class="card-body">
+          <h4 class="card-title mb-3">Tools & Technologies</h4>
+
+          <p class="text-muted">
+            Tools and platforms I use to develop, manage, and deploy projects.
+          </p>
+
+          <div class="mb-3">
+            <span class="badge bg-primary me-2 mb-2">Git</span>
+            <span class="badge bg-dark me-2 mb-2">GitHub</span>
+            <span class="badge bg-success me-2 mb-2">VS Code</span>
+            <span class="badge bg-warning text-dark me-2 mb-2">Figma</span>
+            <span class="badge bg-info text-dark me-2 mb-2">Chrome DevTools</span>
+          </div>
+
+          <p class="text-muted mt-3">
+            Comfortable with version control, debugging, and UI design tools.
+          </p>
+
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+</div>
+
+<footer class="bg-light text-dark pt-5 pb-3 mt-5 border-top">
+  <div class="container">
+
+    <div class="row">
+
+      <!-- About -->
+      <div class="col-md-4 mb-4">
+        <h5 class="fw-bold">Sampath</h5>
+        <p class="text-muted">
+          I am a student at MNR University passionate about web development and building modern, responsive websites.
+        </p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-md-4 mb-4">
+        <h5 class="fw-bold">Quick Links</h5>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-decoration-none text-muted">Home</a></li>
+          <li><a href="#" class="text-decoration-none text-muted">Projects</a></li>
+          <li><a href="#" class="text-decoration-none text-muted">Skills</a></li>
+          <li><a href="#" class="text-decoration-none text-muted">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact / Social -->
+      <div class="col-md-4 mb-4">
+        <h5 class="fw-bold">Connect</h5>
+        <p class="text-muted mb-2">Email: sampath@email.com</p>
+
+        <div class="d-flex gap-2">
+          <a href="#" class="btn btn-outline-dark btn-sm">GitHub</a>
+          <a href="#" class="btn btn-primary btn-sm">LinkedIn</a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Bottom -->
+    <div class="text-center pt-3 border-top">
+      <p class="mb-0 text-muted">
+        © 2026 Sampath | All Rights Reserved
+      </p>
+    </div>
+
+  </div>
+</footer>
+
+</body>
+
+</html>
